@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Nardeen ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+
+    <h1>Will you be my Valentine, Nardeen? 💖</h1>
+
+    <!-- صورة -->
+    <img src="images/nardeen.jpg" class="main-img">
+
+    <!-- الرسائل -->
+    <p class="msg">You are the reason my heart smiles 💕</p>
+    <p class="msg">Every moment with you feels special ✨</p>
+    <p class="msg">So… will you be my Valentine? 🌹</p>
+
+    <!-- استيكرات -->
+    <div class="stickers">
+      <img src="images/sticker1.png">
+      <img src="images/sticker2.png">
+    </div>
+
+    <!-- الأزرار -->
+    <div class="buttons">
+      <button id="yesBtn" onclick="yesAnswer()">Yes 💖</button>
+      <button id="noBtn" onmouseover="moveNo()">No 🙈</button>
+    </div>
+
+    <p id="response"></p>
+
+  </div>
+
+  <!-- قلوب -->
+  <div id="hearts-container"></div>
+
+  <!-- موسيقى -->
+  <audio id="music">
+    <source src="music/love.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
